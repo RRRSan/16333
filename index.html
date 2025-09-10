@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吴嘉诚的个人简历</title>
+    <style>
+        .avatar-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #3498db;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            opacity: 0;
+            animation: fadeIn 1s ease-in forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.2em;
+            color: #2c3e50;
+        }
+        .info {
+            margin: 10px 0;
+            font-size: 1.1em;
+            color: #7f8c8d;
+        }
+        section {
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 1.5em;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .experience, .skills, .interests {
+            margin-left: 20px;
+        }
+        .experience p, .skills p, .interests p {
+            margin: 5px 0;
+        }
+        .highlight {
+            color: #3498db;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="avatar-container">
+                <img src="photo.jpg" alt="头像" class="avatar">
+            </div>
+            <h1>吴嘉诚</h1>
+            <div class="info">
+                <span>男 | 年龄：19 | 家乡：广东茂名</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>教育背景</h2>
+            <div class="experience">
+                <p><span class="highlight">大学：</span>广东科学技术职业学院</p>
+                <p><span class="highlight">专业：</span>人工智能技术应用</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>技术特长</h2>
+            <div class="skills">
+                <p><span class="highlight">编程语言：</span>Python</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>兴趣爱好</h2>
+            <div class="interests">
+                <p><span class="highlight">赛车游戏</span>，<span class="highlight">看live</span></p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // 添加交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('简历加载完成');
+            
+            // 悬停效果
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.addEventListener('mouseenter', () => {
+                    section.style.transform = 'scale(1.02)';
+                    section.style.transition = 'transform 0.3s ease';
+                });
+                section.addEventListener('mouseleave', () => {
+                    section.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
